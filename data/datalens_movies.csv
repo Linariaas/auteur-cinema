@@ -1,0 +1,316 @@
+﻿filmtv_id,title,year,genre,duration,country,directors,avg_vote,critics_vote,public_vote,total_votes
+127,Beröringen,1971,Drama,93,"Sweden, United States",Ingmar Bergman,6.2,6.0,6.0,20
+273,Allemagne neuf zéro,1991,Drama,62,France,Jean-Luc Godard,7.7,8.0,7.0,18
+325,Amarcord,1973,Grotesque,125,Italy,Federico Fellini,8.4,8.69,8.0,438
+350,Le amiche,1955,Drama,106,Italy,Michelangelo Antonioni,6.9,6.94,7.0,86
+357,Der Amerikanische Freund,1977,Drama,128,"Germany, France",Wim Wenders,7.8,7.77,8.0,105
+439,Andrej Rublëv,1966,Drama,174,Soviet Union,Andrei Tarkovsky,8.9,9.05,9.0,157
+577,Aria,1987,Musical,102,Great Britain,"Robert Altman, Bruce Beresford, Bill Bryden, Jean-Luc Godard, Derek Jarman, Franc Roddam, Nicolas Roeg, Ken Russell, Charles Sturridge, Julien Temple",6.0,6.4,6.0,16
+1033,Boccaccio '70,1962,Comedy,150,Italy,"Vittorio De Sica, Federico Fellini, Luchino Visconti, Mario Monicelli",6.4,6.41,6.0,93
+1920,Tout va bien,1972,Drama,95,France,"Jean-Luc Godard, Jean-Pierre Gorin",5.6,5.78,5.0,38
+2063,Deserto rosso,1964,Drama,120,Italy,Michelangelo Antonioni,6.8,6.96,7.0,157
+2077,Detective,1985,Thriller,97,France,Jean-Luc Godard,6.6,6.67,6.0,18
+2194,La dolce vita,1960,Drama,178,Italy,Federico Fellini,8.9,9.53,8.0,450
+2326,Khane-ye Doust Kodjast?,1987,Drama,85,Iran,Abbas Kiarostami,8.4,8.32,8.0,62
+2445,Dune,1984,Sci-Fi,137,United States,David Lynch,6.0,5.68,6.0,279
+2482,L'eclisse,1962,Drama,123,Italy,Michelangelo Antonioni,8.0,8.12,8.0,127
+2634,Fanny och Alexander,1982,Drama,312,"Sweden, France, Germany",Ingmar Bergman,8.8,9.04,9.0,176
+2774,À bout de souffle,1960,Drama,90,France,Jean-Luc Godard,8.2,8.65,8.0,253
+2795,Trollflöjten,1974,Musical,135,Sweden,Ingmar Bergman,7.8,7.5,8.0,32
+3063,Ginger e Fred,1986,Comedy,128,Italy,Federico Fellini,7.2,7.41,7.0,126
+3153,Giulietta degli spiriti,1965,Drama,137,Italy,Federico Fellini,7.3,7.45,7.0,141
+3342,Hammett,1982,Thriller,94,United States,Wim Wenders,6.5,6.71,6.0,21
+3430,Identificazione di una donna,1982,Drama,155,Italy,Michelangelo Antonioni,4.9,4.1,6.0,45
+3553,Ivanovo devstvo,1962,Drama,95,Soviet Union,Andrei Tarkovsky,8.2,8.26,8.0,126
+3608,Intervista,1987,Biography,105,Italy,Federico Fellini,6.9,7.13,7.0,72
+4749,La notte,1961,Drama,122,Italy,Michelangelo Antonioni,8.0,8.04,8.0,177
+4778,Le notti di Cabiria,1956,Drama,128,Italy,Federico Fellini,8.7,8.8,9.0,164
+4977,8 1/2,1963,Grotesque,140,Italy,Federico Fellini,8.8,9.11,8.0,473
+5076,Passion,1982,Drama,86,Switzerland,Jean-Luc Godard,6.7,6.5,7.0,39
+5273,Pickpocket,1959,Drama,75,France,Robert Bresson,8.9,9.16,9.0,125
+5453,Prénom Carmen,1983,Drama,85,France,Jean-Luc Godard,6.5,6.25,7.0,35
+5569,Prova d'orchestra,1978,Drama,70,"Italy, France, Germany",Federico Fellini,7.4,7.57,7.0,90
+5717,Vivre sa vie,1962,Drama,85,France,Jean-Luc Godard,8.2,7.94,9.0,98
+5826,Ran,1985,Drama,163,Japan,Akira Kurosawa,8.6,9.25,8.0,195
+5861,King Lear,1987,Grotesque,91,"United States, Switzerland",Jean-Luc Godard,6.3,6.4,6.0,13
+6034,Ro.Go.Pa.G. - Laviamoci il cervello,1963,Comedy,112,Italy,"Roberto Rossellini, Jean-Luc Godard, Pier Paolo Pasolini, Ugo Gregoretti",7.2,6.86,8.0,65
+6189,Lo sceicco bianco,1952,Comedy,110,Italy,Federico Fellini,7.5,7.6,7.0,200
+6521,La signora senza camelie,1953,Drama,105,Italy,Michelangelo Antonioni,7.2,7.27,7.0,60
+6581,Yume,1990,Drama,120,"Japan, United States",Akira Kurosawa,7.5,7.13,8.0,101
+6595,Solaris,1972,Sci-Fi,160,Soviet Union,Andrei Tarkovsky,8.8,8.93,9.0,266
+6786,Stalker,1979,Sci-Fi,177,Soviet Union,Andrei Tarkovsky,8.6,8.6,9.0,259
+6849,La strada,1954,Drama,94,Italy,Federico Fellini,8.8,8.88,9.0,228
+7063,Le tentazioni del dottor Antonio,1962,Grotesque,53,Italy,Federico Fellini,7.7,7.86,8.0,41
+7138,The Elephant Man,1980,Drama,125,United States,David Lynch,8.8,8.83,9.0,485
+7584,The Serpent's Egg,1977,Drama,119,"West Germany, United States",Ingmar Bergman,6.4,6.0,7.0,61
+7662,Blue Velvet,1986,Noir,120,United States,David Lynch,7.9,7.93,8.0,457
+7780,I vinti,1953,Drama,110,Italy,Michelangelo Antonioni,6.8,7.09,6.0,71
+7813,I vitelloni,1953,Comedy,108,Italy,Federico Fellini,8.6,8.79,8.0,351
+8015,Le mépris,1963,Drama,81,France,Jean-Luc Godard,7.7,7.73,8.0,136
+8078,La voce della luna,1989,Grotesque,116,"Italy, France",Federico Fellini,6.3,6.85,6.0,130
+8180,Bis Ans Ende Der Welt,1991,Sci-Fi,158,Germany,Wim Wenders,6.7,6.45,7.0,64
+8477,I clowns,1970,Documentary,93,"Italy, France",Federico Fellini,7.2,7.38,7.0,67
+8812,Procés de Jeanne d'Arc,1962,Drama,60,France,Robert Bresson,8.4,8.17,9.0,60
+9303,Höstsonaten,1978,Drama,90,"France, Germany",Ingmar Bergman,7.8,7.84,8.0,102
+9808,Djävulens öga,1960,Comedy,85,Sweden,Ingmar Bergman,7.5,7.23,8.0,53
+9864,Der Stand der Dinge,1982,Drama,120,Germany,Wim Wenders,6.8,7.36,6.0,56
+9883,"In weiter Ferne, so nah!",1993,Drama,164,Germany,Wim Wenders,5.6,5.08,6.0,55
+9944,"Paris, Texas",1984,Drama,150,"Germany, France",Wim Wenders,7.5,7.56,8.0,173
+9951,Cronaca di un amore,1950,Drama,110,Italy,Michelangelo Antonioni,7.7,7.93,7.0,108
+9960,Alice in den Städten,1973,Drama,110,Germany,Wim Wenders,8.1,8.31,8.0,92
+9976,Offret - Sacrificatio,1986,Drama,147,Sweden,Andrei Tarkovsky,7.4,8.05,7.0,93
+10017,Falsche bewegung,1975,Drama,103,Germany,Wim Wenders,7.2,7.38,7.0,30
+10037,Twin Peaks: Fire Walk with Me,1992,Drama,135,United States,David Lynch,7.0,6.77,7.0,241
+10057,Im lauf der Zeit,1976,Drama,176,Germany,Wim Wenders,7.9,7.9,8.0,70
+10148,L'avventura,1960,Drama,140,"Italy, France",Michelangelo Antonioni,8.0,8.63,7.0,182
+10159,Hotel Room,1992,Drama,97,United States,"David Lynch, James Signorelli",6.6,5.5,8.0,14
+10231,Blow Up,1966,Drama,110,"Great Britain, Italy",Michelangelo Antonioni,7.7,7.81,8.0,271
+10306,Pierrot le fou,1965,Drama,112,France,Jean-Luc Godard,7.6,7.06,8.0,82
+10352,Les créatures,1966,Drama,90,France,Agnés Varda,6.6,7.2,6.0,12
+11825,Roma,1972,Grotesque,130,Italy,Federico Fellini,8.0,7.86,8.0,106
+11842,Une femme est une femme,1961,Comedy,84,France,Jean-Luc Godard,7.4,7.18,8.0,42
+12123,Sanma no aji,1962,Drama,112,Japan,Yasujiro Ozu,8.7,8.73,9.0,98
+12160,Zabriskie Point,1970,Drama,112,"Italy, United States",Michelangelo Antonioni,7.2,7.58,7.0,192
+12254,Smultronstället,1957,Drama,95,Sweden,Ingmar Bergman,8.8,9.26,8.0,373
+12267,Lotte in Italia,1970,Documentary,55,"Italy, France","Jean-Luc Godard, Jean-Pierre Gorin",5.8,5.29,6.0,18
+12336,Les sept pechés capitaux,1962,Comedy,113,France,"Jean-Luc Godard, Claude Chabrol, Philippe De Broca, Jacques Demy, Sylvain Dhomme, Max Douy, Edouard Molinaro, Roger Vadim",6.2,6.33,6.0,6
+12341,La città delle donne,1980,Grotesque,148,"Italy, France",Federico Fellini,6.7,6.84,7.0,113
+12719,Lisbon Story,1995,Drama,105,"Germany, Portugal",Wim Wenders,6.8,7.0,7.0,55
+12773,Persona,1966,Drama,79,Sweden,Ingmar Bergman,8.7,8.52,9.0,254
+12798,Tystnaden,1963,Drama,95,Sweden,Ingmar Bergman,7.9,7.82,8.0,84
+13021,I tre volti,1965,Comedy,115,Italy,"Michelangelo Antonioni, Mauro Bolognini, Franco Indovina",4.4,4.4,4.0,16
+13424,Une femme douce,1969,Drama,90,France,Robert Bresson,8.2,8.27,8.0,34
+13720,Zire derakhatan zeyton,1994,Comedy,103,Iran,Abbas Kiarostami,7.9,8.55,7.0,39
+13875,Rhapsody in August,1991,Drama,95,Japan,Akira Kurosawa,7.4,7.23,8.0,60
+13999,Nema-ye nazdik,1990,Drama,100,Iran,Abbas Kiarostami,8.4,8.5,8.0,38
+14047,Il bidone,1955,Drama,104,Italy,Federico Fellini,8.0,8.0,8.0,157
+14151,Zendegi edame darad,1992,Comedy,91,Iran,Abbas Kiarostami,8.4,8.89,8.0,36
+14321,Al di là delle nuvole,1995,Drama,113,"Italy, France, Germany","Michelangelo Antonioni, Wim Wenders",5.5,4.94,6.0,88
+14352,Wild at Heart,1990,Noir,124,United States,David Lynch,7.5,7.52,8.0,307
+14494,Nostalghia,1983,Drama,123,"Italy, Soviet Union",Andrei Tarkovsky,7.4,7.65,7.0,100
+14520,Professione reporter,1974,Drama,125,"Italy, France, Spain",Michelangelo Antonioni,7.4,8.04,7.0,164
+14530,Fellini Satyricon,1969,Grotesque,135,Italy,Federico Fellini,7.3,7.4,7.0,111
+14602,Quatre nuits d'un rêveur,1971,Drama,91,"France, Italy",Robert Bresson,7.2,7.73,7.0,52
+14678,Luci del varietà,1951,Comedy,100,Italy,"Alberto Lattuada, Federico Fellini",7.5,7.67,7.0,52
+14797,Såsom i en spegel,1960,Drama,89,Sweden,Ingmar Bergman,8.4,8.64,8.0,134
+14798,Ansiktet,1958,Drama,101,Sweden,Ingmar Bergman,8.1,8.35,8.0,80
+14799,Nattvardsgästerna,1963,Drama,81,Sweden,Ingmar Bergman,8.4,8.52,8.0,132
+14800,Sommarlek,1951,Drama,96,Sweden,Ingmar Bergman,7.7,7.57,8.0,50
+14801,Sommarnattens leende,1955,Comedy,110,Sweden,Ingmar Bergman,7.8,7.78,8.0,63
+14814,E la nave va,1983,Grotesque,132,"Italy, France",Federico Fellini,7.5,7.69,7.0,86
+14900,Die Gebrüder Skladanowsky,1996,Biography,79,Germany,Wim Wenders,5.9,6.0,6.0,17
+15186,Les cent et une nuits de Simon Cinéma,1995,Drama,100,France,Agnés Varda,7.3,7.0,8.0,6
+15619,Tokyo-Ga,1986,Documentary,90,"Germany, United States",Wim Wenders,7.0,6.8,7.0,31
+15923,Twin Peaks,1990,Drama,90,United States,David Lynch,8.3,8.32,8.0,159
+15984,Deux ou trois choses que je sais d'elle,1967,Drama,95,France,Jean-Luc Godard,7.2,7.17,7.0,57
+16012,Au hasard Balthazar,1966,Drama,91,France,Robert Bresson,8.2,9.25,7.0,143
+16063,Le diable probablement,1977,Drama,98,France,Robert Bresson,7.4,7.74,7.0,86
+16080,Ta'm e guilass,1997,Drama,95,Iran,Abbas Kiarostami,7.6,7.8,7.0,106
+16210,Nick's Movie - Lighthing over Water,1980,Drama,85,"United States, Germany",Wim Wenders,7.1,7.0,7.0,30
+16321,Der Scharlachrote Buchstabe,1972,Drama,85,Germany,Wim Wenders,6.3,6.0,7.0,18
+16361,Die angst des tormanns beim elfmeter,1971,Drama,84,Germany,Wim Wenders,6.6,7.29,6.0,18
+16568,Kvinnors väntan,1952,Drama,80,Sweden,Ingmar Bergman,7.2,7.0,7.0,33
+16573,Il mistero di Oberwald,1980,Drama,128,Italy,Michelangelo Antonioni,5.4,5.0,6.0,26
+16577,Larmar och goer sig till,1997,Comedy,120,Sweden,Ingmar Bergman,6.8,6.8,7.0,18
+16643,The End of the Violence,1997,Drama,125,"Germany, France, United States",Wim Wenders,5.7,5.83,6.0,32
+17060,Lost Highway,1997,Noir,134,United States,David Lynch,8.1,8.12,8.0,379
+17223,Vent d'est,1969,Documentary,70,"France, Italy",Jean-Luc Godard,5.4,5.0,6.0,9
+17421,Mat' i syn,1997,Drama,67,Russia,Aleksandr Sokurov,8.7,8.95,8.0,91
+17545,Jacquot de Nantes,1991,Drama,118,France,Agnés Varda,7.0,7.0,7.0,13
+17940,L'amore in città,1953,Drama,104,Italy,"Michelangelo Antonioni, Federico Fellini, Alberto Lattuada, Carlo Lizzani, Francesco Maselli, Dino Risi, Cesare Zavattini",6.6,6.67,7.0,31
+18088,Viskiningar och rop,1973,Drama,91,Sweden,Ingmar Bergman,8.2,8.9,7.0,220
+18185,Kagemusha,1980,Drama,159,Japan,Akira Kurosawa,8.0,7.89,8.0,107
+18285,Mossafer,1974,Drama,70,Iran,Abbas Kiarostami,8.0,8.0,8.0,16
+18717,Buena Vista Social Club,1998,Musical,101,"United States, Germany, France, Cuba",Wim Wenders,7.0,6.57,7.0,56
+18925,Bad ma ra khahad bord,1999,Drama,118,"Iran, France",Abbas Kiarostami,7.3,7.45,7.0,33
+19143,Mouchette,1967,Drama,80,France,Robert Bresson,8.5,8.6,8.0,79
+19197,Il grido,1957,Drama,116,Italy,Michelangelo Antonioni,8.4,8.33,9.0,121
+19360,The Straight Story,1999,Drama,111,United States,David Lynch,8.6,8.69,8.0,493
+19482,Ansikte mot ansikte,1976,Drama,135,Sweden,Ingmar Bergman,7.5,7.54,7.0,36
+19567,The Million Dollar Hotel,1999,Drama,121,United States,Wim Wenders,5.0,4.71,5.0,76
+19656,Nouvelle Vague,1990,Comedy,89,France,Jean-Luc Godard,6.5,5.5,8.0,17
+19755,Tokyo monogatari,1953,Drama,136,Japan,Yasujiro Ozu,9.1,9.36,9.0,178
+19797,Molokh,1999,Grotesque,103,"Russia, Germany",Aleksandr Sokurov,7.9,7.94,8.0,83
+20184,Lancelot du Lac,1974,Drama,85,"France, Italy",Robert Bresson,7.2,7.23,7.0,73
+20429,Vostochnaya elegiya,1996,Drama,68,Russia,Aleksandr Sokurov,8.5,9.0,8.0,5
+20666,Il Casanova di Federico Fellini,1976,Grotesque,165,Italy,Federico Fellini,7.9,8.17,8.0,135
+20828,Alphaville: une étrange aventure de Lemmy Caution,1965,Sci-Fi,98,France,Jean-Luc Godard,6.9,6.71,7.0,72
+20896,Det sjunde inseglet,1957,Drama,96,Sweden,Ingmar Bergman,8.9,9.14,9.0,418
+20898,Efter repetitionen,1983,Drama,70,Sweden,Ingmar Bergman,7.3,7.0,8.0,27
+20921,Aus dem Leben der Marionetten,1980,Drama,104,Germany,Ingmar Bergman,7.3,6.88,8.0,38
+20953,Jungfrukällan,1960,Drama,89,Sweden,Ingmar Bergman,8.4,8.27,9.0,146
+21007,Scener ur ett äktenskap,1973,Drama,155,Sweden,Ingmar Bergman,8.0,7.95,8.0,116
+21167,Grandeur et décadence d'un petit commerce de cinéma,1986,Drama,92,"France, Switzerland",Jean-Luc Godard,6.5,5.25,8.0,8
+21514,Eraserhead,1977,Grotesque,90,United States,David Lynch,8.2,8.57,8.0,322
+21564,Cléo de 5 à 7,1962,Drama,85,"France, Italy",Agnés Varda,8.0,8.14,8.0,74
+21741,Soshun,1956,Drama,144,Japan,Yasujiro Ozu,7.8,7.67,8.0,32
+21999,Tre passi nel delirio,1967,Drama,121,"Italy, France","Roger Vadim, Louis Malle, Federico Fellini",6.6,6.27,7.0,85
+22145,ABC Africa,2001,Documentary,85,Iran,Abbas Kiarostami,6.7,7.0,6.0,11
+22223,L'argent,1983,Drama,85,France,Robert Bresson,8.3,8.47,8.0,77
+22301,Mulholland Drive,2001,Noir,145,United States,David Lynch,8.5,8.76,8.0,663
+22307,Deux fois cinquante ans de cinéma français,1995,Documentary,50,France,"Jean-Luc Godard, Anne-Marie Miéville",6.5,8.0,5.0,4
+22701,Russkij kovceg,2002,Drama,96,Russia,Aleksandr Sokurov,8.1,8.46,8.0,183
+22704,Ten,2002,Comedy,94,"Iran, France",Abbas Kiarostami,6.8,6.5,7.0,24
+22896,Sauve qui peut (la vie),1980,Comedy,87,"France, Switzerland",Jean-Luc Godard,7.3,7.33,7.0,11
+22908,Kvinnodröm,1955,Comedy,87,Sweden,Ingmar Bergman,7.0,6.5,7.0,27
+23005,Nära livet,1958,Drama,84,Sweden,Ingmar Bergman,7.2,7.0,7.0,32
+23065,Amore e rabbia,1969,Drama,100,"Italy, France","Marco Bellocchio, Bernardo Bertolucci, Jean-Luc Godard, Carlo Lizzani, Pier Paolo Pasolini, Elda Tattoli",6.0,5.83,6.0,23
+23076,Tengoku to jigoku,1963,Drama,143,Japan,Akira Kurosawa,8.4,8.13,9.0,127
+23113,Aufzeichnungen zu Kleidern und Städten,1989,Documentary,81,"Germany, France",Wim Wenders,7.8,7.0,9.0,4
+23115,För att inte tala om alla dessa kvinnor,1964,Comedy,80,Sweden,Ingmar Bergman,6.7,6.09,7.0,30
+23260,Rashômon,1950,Drama,88,Japan,Akira Kurosawa,9.1,9.19,9.0,282
+23314,Riten,1969,Drama,72,Sweden,Ingmar Bergman,7.2,7.2,7.0,35
+23346,De två saliga,1986,Drama,81,Sweden,Ingmar Bergman,6.7,6.8,7.0,8
+23372,Sans toit ni loi,1985,Drama,105,France,Agnés Varda,7.6,7.69,8.0,53
+23395,Shichi-nin no Samurai,1954,Adventure,200,Japan,Akira Kurosawa,9.3,9.54,9.0,329
+23412,Yojimbo,1961,Adventure,110,Japan,Akira Kurosawa,8.5,8.64,8.0,129
+23677,Ten Minutes Older: The Cello,2002,Drama,146,"Germany, Great Britain","Bernardo Bertolucci, Claire Denis, Mike Figgis, Jean-Luc Godard, Jiri Menzel, Michael Radford, Volker Schlöndorff, István Szabó",7.0,7.25,7.0,15
+24270,Der Himmel über Berlin,1987,Fantasy,130,"Germany, France",Wim Wenders,7.4,7.33,7.0,213
+24313,Bakushu,1951,Drama,124,Japan,Yasujiro Ozu,8.4,8.67,8.0,24
+24445,Kumonosu-Jo,1957,Drama,108,Japan,Akira Kurosawa,8.6,8.65,9.0,114
+24474,Ochazuke no aji,1952,Drama,115,Japan,Yasujiro Ozu,7.5,7.44,8.0,25
+24591,Otets i syn,2003,Drama,83,"Russia, Germany, Italy, Netherlands",Aleksandr Sokurov,7.4,7.33,7.0,29
+24648,Zerkalo,1974,Drama,105,Soviet Union,Andrei Tarkovsky,7.9,7.52,8.0,110
+24680,The Soul of a Man,2002,Documentary,100,United States,Wim Wenders,7.1,7.0,7.0,25
+24876,Till glädje,1950,Drama,98,Sweden,Ingmar Bergman,7.6,7.17,8.0,10
+24879,En lektion i kärlek,1954,Comedy,96,Sweden,Ingmar Bergman,7.1,6.83,7.0,22
+24880,Sommaren med Monika,1953,Drama,96,Sweden,Ingmar Bergman,7.5,7.68,7.0,92
+24885,Higanbana,1958,Comedy,110,Japan,Yasujiro Ozu,8.2,7.86,8.0,59
+25034,Tokyo boshoku,1957,Mélo,141,Japan,Yasujiro Ozu,8.3,8.0,9.0,26
+25189,Bande à part,1964,Noir,97,France,Jean-Luc Godard,7.8,7.71,8.0,96
+25467,Dolce,2000,Documentary,61,"Russia, Japan",Aleksandr Sokurov,7.7,8.0,7.0,9
+25468,Akibiyori,1960,Drama,124,Japan,Yasujiro Ozu,7.9,8.09,8.0,45
+25666,Dukhovnye golosa,1995,Documentary,328,Russia,Aleksandr Sokurov,8.0,8.0,8.0,3
+25747,Ohayô,1959,Comedy,94,Japan,Yasujiro Ozu,7.8,7.82,8.0,52
+25844,Week-end,1967,Grotesque,95,"France, Italy",Jean-Luc Godard,6.7,6.7,7.0,43
+26152,Hakuchi,1951,Drama,166,Japan,Akira Kurosawa,8.3,8.45,8.0,46
+26430,British Sounds,1970,Documentary,50,"France, Great Britain",Jean-Luc Godard,6.1,6.0,6.0,6
+26546,Notre musique,2004,Drama,80,France,Jean-Luc Godard,6.8,6.0,8.0,6
+26552,Five,2004,Documentary,74,Iran,Abbas Kiarostami,8.3,,8.0,3
+26588,Ici et ailleurs,1976,Documentary,52,France,"Jean-Luc Godard, Anne-Marie Miéville",5.8,5.0,7.0,5
+26932,Nan va koutcheh/Zang-e tafrih/Dow rahehal baraye yek massaleh/Hamsarayan,1982,,43,Iran,Abbas Kiarostami,7.8,8.0,8.0,3
+27027,Eros,2004,Drama,109,"France, Italy, Luxembourg","Wong Kar-wai, Steven Soderbergh, Michelangelo Antonioni",5.4,5.33,5.0,81
+27054,Land of Plenty,2004,Drama,114,United States,Wim Wenders,6.3,5.82,7.0,62
+27069,Kamen',1992,Drama,73,Russia,Aleksandr Sokurov,6.9,7.8,6.0,16
+27125,Saraband,2003,Drama,120,Sweden,Ingmar Bergman,7.6,7.55,8.0,36
+27800,Dersu Uzala,1975,Adventure,140,"Soviet Union, Japan",Akira Kurosawa,8.5,8.56,8.0,153
+27808,Ikiru,1952,Drama,143,Japan,Akira Kurosawa,9.1,9.26,9.0,147
+27825,Warvi yatsui hodo yoku nemuru,1960,Drama,151,Japan,Akira Kurosawa,7.9,8.0,8.0,41
+27827,Dodès'ka-dèn,1970,Drama,140,Japan,Akira Kurosawa,7.9,7.33,9.0,66
+27828,Akahige,1965,Drama,185,Japan,Akira Kurosawa,8.2,7.8,9.0,67
+27833,Tsubaki Sanjuro,1962,Adventure,96,Japan,Akira Kurosawa,7.7,7.67,8.0,62
+27834,Kakushi toride no san-akunin,1958,Adventure,139,Japan,Akira Kurosawa,8.3,8.17,8.0,107
+27835,Donzoko,1957,Drama,137,Japan,Akira Kurosawa,8.0,8.0,8.0,33
+27841,Le gai savoir,1968,Drama,94,"France, Germany",Jean-Luc Godard,5.4,4.67,6.0,12
+27842,Le petit soldat,1960,Drama,88,France,Jean-Luc Godard,6.7,6.4,7.0,29
+27843,Les carabiniers,1963,Drama,80,"France, Italy",Jean-Luc Godard,7.2,7.11,7.0,26
+27844,Une femme mariée,1964,Drama,98,France,Jean-Luc Godard,7.6,7.0,8.0,39
+27845,Masculin féminin,1966,Comedy,110,France,Jean-Luc Godard,6.7,6.56,7.0,37
+27846,Made in Usa,1966,Thriller,90,France,Jean-Luc Godard,5.6,5.2,6.0,19
+27847,La chinoise,1967,Drama,90,France,Jean-Luc Godard,7.4,7.64,7.0,49
+27849,"Je vous salue, Marie",1984,Drama,72,France,Jean-Luc Godard,7.1,6.8,7.0,45
+27850,Soigne ta droite,1986,Comedy,81,"France, Switzerland",Jean-Luc Godard,5.7,5.33,6.0,15
+27871,Gycklarnas afton,1953,Drama,93,Sweden,Ingmar Bergman,7.6,7.75,7.0,38
+27874,Journal d'un curé de campagne,1951,Drama,110,France,Robert Bresson,8.5,9.0,8.0,82
+27875,Un condamné à mort s'est échappé,1956,Drama,95,France,Robert Bresson,9.0,9.25,9.0,131
+27959,Le bonheur,1965,Romantic,75,France,Agnés Varda,7.9,8.0,8.0,20
+27960,Les Glaneurs et la glaneuse,2000,Documentary,82,France,Agnés Varda,7.9,7.5,8.0,22
+27961,Jane B. par Agnès Varda,1987,Biography,95,France,Agnés Varda,7.2,7.33,7.0,6
+28138,Block-notes di un regista,1969,Documentary,60,United States,Federico Fellini,6.4,6.5,6.0,25
+28190,Madadayo,1993,Drama,134,Japan,Akira Kurosawa,7.8,7.44,8.0,32
+28287,Tickets,2005,Comedy,120,"Italy, Great Britain, Iran","Ermanno Olmi, Abbas Kiarostami, Ken Loach",5.6,5.38,6.0,44
+28921,Don't Come Knockin',2005,Comedy,122,"Germany, France",Wim Wenders,6.8,6.84,7.0,102
+29064,"Marija, krest'janskaja elegija",1988,,41,Soviet Union,Aleksandr Sokurov,7.5,7.25,8.0,10
+29066,Elegija Rossii,1992,,68,Russia,Aleksandr Sokurov,8.2,8.0,8.0,5
+29068,Peterburgskij dnevnik - Mozart Requiem,2004,Documentary,71,Russia,Aleksandr Sokurov,7.4,8.0,7.0,9
+29171,Povinnost',1998,,210,Russia,Aleksandr Sokurov,7.8,7.5,8.0,3
+29411,Shubun,1950,Drama,104,Japan,Akira Kurosawa,6.6,6.63,7.0,30
+29687,Al'tovaya sonata: Dmitrij Shostakovic,1981,Documentary,80,Soviet Union,"Aleksandr Sokurov, Semën Aranovic",8.7,8.0,9.0,4
+29712,Smirennaja zizn',1997,,76,Russia,Aleksandr Sokurov,7.9,7.5,8.0,5
+30722,Telets,2001,Drama,101,Russia,Aleksandr Sokurov,8.0,8.08,8.0,42
+30915,Solnze,2005,Drama,115,"Russia, France, Italy, Switzerland",Aleksandr Sokurov,7.9,7.83,8.0,87
+31081,Ikimono no kiroku,1955,Drama,103,Japan,Akira Kurosawa,7.6,7.6,8.0,18
+31172,Sånt händer inte här,1950,Drama,84,Sweden,Ingmar Bergman,5.5,4.67,6.0,6
+31173,Herr Sleeman kommer,1957,Drama,43,Sweden,Ingmar Bergman,5.0,5.0,,3
+31174,Venetianskan,1958,Drama,56,Sweden,Ingmar Bergman,5.7,5.67,,3
+31177,Ett Drömspel,1963,Drama,113,Sweden,Ingmar Bergman,6.0,6.0,,3
+31178,Vargtimmen,1968,Drama,90,Sweden,Ingmar Bergman,7.7,7.44,8.0,88
+31179,Skammen,1968,Drama,103,Sweden,Ingmar Bergman,7.4,7.0,8.0,32
+31180,Fårödokument 1969,1969,Documentary,78,Sweden,Ingmar Bergman,6.0,6.0,6.0,3
+31181,En Passion,1969,Drama,101,Sweden,Ingmar Bergman,7.3,7.09,8.0,27
+31183,Fårö-dokument 1979,1979,Documentary,103,Sweden,Ingmar Bergman,6.8,6.0,8.0,5
+31185,Dokument Fanny och Alexander,1986,Documentary,110,Sweden,Ingmar Bergman,6.8,6.67,7.0,4
+31186,Markisinnan de Sade,1992,Drama,104,Sweden,Ingmar Bergman,5.3,5.33,,3
+31187,Backanterna,1993,Drama,140,Sweden,Ingmar Bergman,6.7,6.67,,3
+31198,One Plus One,1968,Musical,100,Great Britain,Jean-Luc Godard,7.1,7.13,7.0,20
+32903,Odinokij golos celoveka,1978,Drama,87,Soviet Union,Aleksandr Sokurov,6.4,6.67,6.0,16
+32930,Katok i skripka,1960,Drama,44,Soviet Union,Andrei Tarkovsky,7.8,7.67,8.0,33
+33247,Den' zatmenija,1988,Drama,131,Soviet Union,Aleksandr Sokurov,7.4,7.33,7.0,23
+33472,Éloge de l'amour,2001,Drama,97,"France, Switzerland",Jean-Luc Godard,7.4,7.5,7.0,8
+34844,INLAND EMPIRE,2006,Sperimental,172,"United States, Poland, France",David Lynch,7.6,7.48,8.0,298
+36466,"Elegija zhizni: Rostropovic, Vishnevskaja",2006,Documentary,110,Russia,Aleksandr Sokurov,7.5,8.0,7.0,11
+36929,Spasi i sochrani,1989,Drama,168,Soviet Union,Aleksandr Sokurov,7.3,7.8,7.0,19
+36952,Aleksandra,2007,Drama,92,Russia,Aleksandr Sokurov,7.4,7.06,8.0,51
+37202,Loin du Vietnam,1967,Drama,111,France,"Jean-Luc Godard, Joris Ivens, Agnés Varda, Alain Resnais, William Klein, Claude Lelouch",7.0,7.5,7.0,15
+37437,Chacun son cinéma,2007,Sperimental,110,France,"Amos Gitai, Luc Dardenne, Jean-Pierre Dardenne, Theo Anghelopoulos, Ethan Coen, Ken Loach, Zhang Yimou, Wong Kar-wai, Nanni Moretti, Takeshi Kitano, Abbas Kiarostami, Atom Egoyan, Joel Coen, Manoel de Oliveira, Wim Wenders, Olivier Assayas, Lars von Trier, Michael Cimino, Jane Campion, Claude Lelouch, David Cronenberg, Bille August, Walter Salles, Alejandro González Iñárritu, Gus Van Sant, Raoul Ruiz, Aki Kaurismäki, Raymond Depardon, Andrey Konchalovskiy, Roman Polanski, Chen Kaige, Hou Hsiao-hsien, Tsai Ming-liang, Elia Suleiman, Youssef Chahine",6.7,6.8,7.0,19
+38270,The Palermo Shooting,2008,Drama,124,Italy,Wim Wenders,5.4,5.75,5.0,26
+39093,Roonevesht barabar asl ast,2009,Drama,106,"Italy, Iran, France",Abbas Kiarostami,5.7,5.75,6.0,65
+39138,Les Plages d'Agnès,2008,Documentary,100,France,Agnés Varda,8.4,8.67,8.0,16
+39347,8,2008,Drama,100,France,"Gael García Bernal, Jane Campion, Jan Kounen, Mira Nair, Gaspar Noé, Abderrahmane Sissako, Wim Wenders, Gus Van Sant",5.8,5.0,7.0,7
+40996,Citaem blokadnuju knigu,2009,Documentary,96,Russia,Aleksandr Sokurov,6.2,6.0,6.0,8
+42253,Segodnya uvolneniya ne budet ,1958,Drama,46,Soviet Union,"Andrei Tarkovsky, Aleksandr Gordon",6.9,7.0,7.0,20
+42457,Socialisme,2010,Drama,101,"Switzerland, France","Jean-Luc Godard, Anne-Marie Miéville",5.9,6.2,6.0,9
+42645,Histoire(s) du cinéma: Toutes les histoires ,1988,Documentary,51,France,Jean-Luc Godard,9.0,8.0,10.0,5
+42646,Histoire(s) du cinéma: Une histoire seule ,1989,,42,France,Jean-Luc Godard,8.6,8.0,9.0,7
+42679,Shirin,2008,Drama,92,Iran,Abbas Kiarostami,7.3,8.0,7.0,3
+43274,Ten Minutes Older: The Trumpet,2002,Drama,92,"Spain, Great Britain, Germany, Finland, China","Chen Kaige, Victor Erice, Werner Herzog, Jim Jarmusch, Aki Kaurismäki, Spike Lee, Wim Wenders",6.5,6.71,6.0,24
+43767,Elegiya dorogi,2001,Drama,48,"France, Russia, Netherlands",Aleksandr Sokurov,7.8,7.67,8.0,10
+43837,For Ever Mozart,1996,Comedy,84,"France, Switzerland",Jean-Luc Godard,5.5,5.0,6.0,3
+43881,Pina,2011,Documentary,100,"Germany, France, Great Britain",Wim Wenders,7.7,7.83,8.0,90
+44471,12 registi per 12 città,1989,Documentary,90,Italy,"Michelangelo Antonioni, Bernardo Bertolucci, Carlo Lizzani, Lina Wertmüller, Francesco Rosi, Franco Zeffirelli, Mario Monicelli, Mauro Bolognini, Ermanno Olmi, Alberto Lattuada, Giuseppe Bertolucci, Mario Soldati, Gillo Pontecorvo",5.4,5.67,5.0,10
+45162,Faust,2010,Drama,134,Russia,Aleksandr Sokurov,7.7,7.87,8.0,184
+46235,Tadjrebeh,1973,Drama,53,Iran,Abbas Kiarostami,7.4,7.33,8.0,5
+46371,Leningradskaja Retrospektiva 1957 - 1990,1990,Documentary,659,Soviet Union,Aleksandr Sokurov,7.6,7.0,8.0,6
+46703,Un film comme les autres,1968,Drama,120,France,Jean-Luc Godard,3.8,2.0,6.0,9
+47224,Krug vtoroy,1990,Drama,92,Soviet Union,Aleksandr Sokurov,7.2,7.33,7.0,5
+47501,Numéro deux,1975,Drama,88,France,Jean-Luc Godard,6.3,4.0,9.0,3
+49627,Munekata kyôdai,1950,Drama,116,Japan,Yasujiro Ozu,7.9,8.0,8.0,6
+50005,Like Someone In Love,2012,Drama,109,"Iran, France, Japan",Abbas Kiarostami,6.5,6.36,7.0,42
+50282,Chambre 666,1982,Documentary,44,"France, Germany ",Wim Wenders,6.5,6.25,7.0,9
+52502,Chung Kuo - Cina,1972,Documentary,207,Italy,Michelangelo Antonioni,6.5,6.0,7.0,9
+52887,Scénario du film 'Passion',1982,Documentary,54,"France, Switzerland",Jean-Luc Godard,5.1,5.0,5.0,11
+53153,JLG/JLG - autoportrait de décembre,1994,Documentary,62,France,Jean-Luc Godard,5.8,4.67,7.0,13
+53161,Moments choisis des histoire(s) du cinéma,2004,Documentary,84,France,Jean-Luc Godard,5.8,4.0,8.0,5
+53170,Adieu au langage,2014,Drama,70,Switzerland,Jean-Luc Godard,7.2,7.0,7.0,46
+55484,Mundo Invisível,2012,Drama,83,Brazil,"Wim Wenders, Theo Anghelopoulos, Atom Egoyan, Manoel de Oliveira, Guy Maddin, Marco Bechis, Gian Vittorio Baldi, Laís Bodanzky, Maria De Medeiros, Jerzy Stuhr, Beto Brant, Cisco Vasquez",6.5,5.0,8.0,3
+55625,Shade and Light,2014,Documentary,100,"France, Germany, Portugal","Wim Wenders, Juliano Ribeiro Salgado",7.5,7.4,8.0,162
+57404,Kung-fu master!,1987,Drama,80,France,Agnés Varda,7.5,8.0,7.0,15
+58533,Kohayagawa-ke no aki,1961,Drama,103,Japan,Yasujiro Ozu,8.0,8.0,8.0,15
+59714,3x3D,2013,Sperimental,70,"France, Portugal","Jean-Luc Godard, Peter Greenaway, Edgar Pêra",5.2,6.0,4.0,7
+62774,Every Thing Will Be Fine,2015,Drama,118,"Germany, Canada, Norway",Wim Wenders,5.7,5.31,6.0,74
+62851,We Need Happiness,2010,Documentary,52,France,"Aleksandr Sokurov, Alexei Jankowski",7.1,7.25,7.0,10
+64376,Lumière et compagnie,1995,Documentary,88,"France, Denmark, Spain, Sweden","Theo Anghelopoulos, Vicente Aranda, John Boorman, Youssef Chahine, Alain Corneau, Costa-Gavras, Raymond Depardon, Francis Girod, Peter Greenaway, Lasse Hallström, Hugh Hudson, Gaston Kaboré, Abbas Kiarostami, Cédric Klapisch, Andrey Konchalovskiy, Spike Lee, Claude Lelouch, Bigas Luna, Sarah Moon , Arthur Penn, Lucian Pintilie, Helma Sanders-Brahms, Jerry Schatzberg, Jean-Louis Trintignant, Fernando Trueba, Liv Ullmann, Jaco Van Dormael , Régis Wargnier, Wim Wenders, Yoshishige Yoshida, Zhang Yimou, Merzak Allouache, Gabriel Axel, Michael Haneke, James Ivory, Patrice Leconte, David Lynch, Ismail Merchant, Claude Miller, Idrissa Ouedraogo, Jacques Rivette",6.3,5.5,7.0,9
+64598,Tikhiye stranitsy,1994,Drama,77,"Russia, Germany",Aleksandr Sokurov,6.9,6.67,7.0,17
+65185,Duran Duran: Unstaged,2011,Documentary,121,United States,David Lynch,6.4,6.0,7.0,11
+66437,Cathedrals of Culture,2014,Documentary,150,"Germany, France, Austria, Denmark, Norway","Wim Wenders, Michael Glawogger, Michael Madsen (II), Robert Redford, Margreth Olin, Karim Ainouz",6.2,5.33,7.0,6
+67178,Le ponts de Sarajevo,2014,Sperimental,100,"Bosnia and Herzegovina, France, Switzerland, Italy, Germany, Portugal, Bulgaria","Jean-Luc Godard, Ursula Meier, Sergei Loznitsa, Cristi Puiu, Aida Begic, Angela Schanelec, Isild Le Besco, Kamen Kalev, Vincenzo Marra, Leonardo Di Costanzo, Vladimir Perisic, Marc Recha, Teresa Villaverde",5.8,6.0,6.0,16
+67531,Intonatsiya. Yuri Temirkanov,2008,Documentary,94,Russia,Aleksandr Sokurov,7.3,7.5,7.0,6
+68743,Industrial Symphony No. 1: The Dream of the Brokenhearted,1990,Drama,50,United States,David Lynch,6.6,6.5,7.0,5
+73573,Le Louvre sous l'Occupation,2015,Documentary,88,"France, Germany, Russia",Aleksandr Sokurov,6.9,7.06,7.0,86
+80232,Tempo di viaggio,1983,Documentary,62,Italy,"Tonino Guerra, Andrei Tarkovsky",7.0,7.0,7.0,24
+81797,Lions Love,1969,Comedy,110,"United States, France",Agnés Varda,6.9,7.5,6.0,6
+82873,Hélas pour moi,1993,Comedy,95,"France, Switzerland",Jean-Luc Godard,4.8,4.5,5.0,4
+83761,Les beaux jours d'Aranjuez,2016,Drama,97,"France, Germany",Wim Wenders,3.9,4.4,3.0,8
+86767,Submergence,2017,Drama,112,United States,Wim Wenders,4.8,5.0,5.0,49
+136793,La Pointe-Courte,1955,Drama,89,France,Agnés Varda,7.2,7.0,7.0,12
+138480,Le Livre d'Image,2018,Sperimental,90,France,Jean-Luc Godard,6.6,6.6,7.0,27
+139420,"Visages, villages",2017,Documentary,90,France,"JR, Agnés Varda",7.9,7.7,8.0,48
+140922,Mur murs,1981,Documentary,85,"France, United States",Agnés Varda,7.2,7.0,7.0,4
+141063,24 Frames,2017,Sperimental,120,Iran,Abbas Kiarostami,7.1,8.0,6.0,5
+142587,Pope Francis - A Man of His Word,2018,Documentary,96,"Italy, France, Germany",Wim Wenders,4.7,5.33,4.0,16
+154919,Ukikusa,1959,Drama,119,Japan,Yasujiro Ozu,8.5,8.4,9.0,10
+155657,Varda par Agnès,2018,Documentary,115,France,Agnés Varda,7.9,8.0,8.0,13
+168369,Rabbits,2002,Fantasy,43,United States,David Lynch,6.3,5.0,8.0,6
+199710,Documenteur,1981,Drama,65,"France, United States",Agnés Varda,7.5,7.5,8.0,4
+199711,Daguerreotypes,1975,Documentary,78,"France, Germany",Agnés Varda,8.1,9.0,7.0,9
+203568,Agnès de ci de là Varda,2011,Documentary,236,France,Agnés Varda,7.5,7.0,8.0,3
